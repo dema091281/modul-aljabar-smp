@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Modul belajar Matematika SMP: Aljabar oleh Redho Putra.">
+<title>Modul Matematika SMP — Aljabar | Redho Putra</title>
+<style>
+:root{--navy:#14213d;--blue:#2563eb;--sky:#eaf2ff;--teal:#0f766e;--ink:#1f2937;--muted:#64748b;--paper:#fff;--bg:#f3f6fb;--line:#e2e8f0;--gold:#f59e0b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(135deg,#14213d,#1d4ed8);color:white;padding:48px 20px 42px}
+.hero{max-width:1050px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;font-weight:800;color:#bfdbfe}
+h1{font-size:clamp(2rem,5vw,3.35rem);line-height:1.12;margin:12px 0}.hero p{max-width:720px;color:#e0eaff;font-size:1.08rem}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #ffffff55;border-radius:99px;padding:5px 12px;font-size:.85rem}
+.layout{max-width:1120px;margin:26px auto;padding:0 18px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:22px}
+nav{align-self:start;position:sticky;top:16px;background:white;border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 5px 20px #0f172a0a}
+nav strong{display:block;margin-bottom:10px;color:var(--navy)}nav a{display:block;text-decoration:none;color:#475569;padding:7px 9px;border-radius:8px;font-size:.92rem}nav a:hover{background:var(--sky);color:var(--blue)}
+main{min-width:0}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,28px);margin-bottom:20px;box-shadow:0 5px 20px #0f172a08}
+h2{color:var(--navy);font-size:1.55rem;line-height:1.3;margin:0 0 14px}h3{color:#1e40af;margin:22px 0 8px;font-size:1.13rem}
+.lead{font-size:1.04rem;color:#475569}.callout{background:#eff6ff;border-left:4px solid var(--blue);padding:13px 16px;border-radius:8px;margin:14px 0}
+.note{background:#f0fdfa;border-left:4px solid var(--teal);padding:13px 16px;border-radius:8px;margin:14px 0}
+.formula{background:#f8fafc;border:1px dashed #94a3b8;border-radius:10px;padding:12px 15px;font-weight:700;color:#0f172a;margin:10px 0}
+table{border-collapse:collapse;width:100%;margin:12px 0;font-size:.95rem}th,td{border:1px solid var(--line);padding:9px 11px;text-align:left}th{background:#eff6ff;color:#1e3a8a}
+ul,ol{padding-left:23px}.tag{display:inline-block;border-radius:6px;padding:2px 8px;font-size:.78rem;font-weight:800;margin-right:6px}.easy{background:#dcfce7;color:#166534}.medium{background:#fef3c7;color:#92400e}.hard{background:#fee2e2;color:#991b1b}
+details{border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin:10px 0;background:#fff}summary{cursor:pointer;font-weight:700;color:#1e3a8a}details p{margin-bottom:4px}
+.example{border:1px solid var(--line);border-radius:12px;padding:15px;margin:12px 0}.steps{color:#475569;margin:7px 0}
+button{border:0;background:var(--blue);color:white;border-radius:9px;padding:9px 14px;font-weight:700;cursor:pointer}button:hover{background:#1d4ed8}
+.quiz-q{padding:13px 0;border-bottom:1px solid var(--line)}.quiz-q:last-child{border:0}.quiz-q label{display:block;margin:5px 0;cursor:pointer}.result{font-weight:700;margin-top:12px}
+footer{text-align:center;padding:28px 16px;color:#64748b;font-size:.9rem}
+.small{font-size:.9rem;color:var(--muted)}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}nav{position:static}nav .links{display:grid;grid-template-columns:1fr 1fr;gap:2px}.grid2{grid-template-columns:1fr}}
+@media print{body{background:white}nav,button{display:none}.layout{display:block;max-width:none}.card{box-shadow:none;break-inside:avoid}header{padding:25px}}
+</style>
+</head>
+<body>
+<header><div class="hero">
+<div class="eyebrow">Modul belajar mandiri • Matematika SMP</div>
+<h1>Memahami Aljabar</h1>
+<p>Belajar dari konsep paling dasar, memahami cara menyederhanakan bentuk aljabar, hingga menyelesaikan soal bertingkat. Dilengkapi contoh dan latihan dengan pembahasan.</p>
+<div class="meta"><span class="pill">Kelas VII–IX</span><span class="pill">Dasar → Lanjutan</span><span class="pill">Belajar mandiri</span></div>
+</div></header>
+<div class="layout">
+<nav><strong>Daftar Isi</strong><div class="links">
+<a href="#tujuan">Tujuan belajar</a><a href="#dasar">1. Mengenal aljabar</a><a href="#suku">2. Suku & koefisien</a><a href="#operasi">3. Operasi aljabar</a><a href="#substitusi">4. Substitusi</a><a href="#distributif">5. Distributif</a><a href="#persamaan">6. Persamaan</a><a href="#soal">Contoh bertingkat</a><a href="#latihan">Latihan mandiri</a><a href="#ringkasan">Ringkasan</a>
+</div></nav>
+<main>
+<section class="card" id="tujuan"><h2>Tujuan belajar</h2>
+<p>Setelah mempelajari modul ini, siswa diharapkan mampu:</p>
+<ul><li>Menjelaskan arti variabel, konstanta, koefisien, suku, dan bentuk aljabar.</li><li>Membedakan suku sejenis dan tidak sejenis.</li><li>Melakukan penjumlahan, pengurangan, perkalian, dan pembagian bentuk aljabar sederhana.</li><li>Menggunakan sifat distributif dan substitusi nilai variabel.</li><li>Menyelesaikan persamaan linear satu variabel sederhana.</li></ul>
+<div class="callout"><b>Saran belajar:</b> pelajari satu bagian, tulis kembali contoh di buku, lalu kerjakan latihan tanpa melihat pembahasan terlebih dahulu.</div></section>
+
+<section class="card" id="dasar"><h2>1. Mengenal aljabar</h2>
+<p>Aljabar adalah cabang matematika yang menggunakan huruf atau simbol untuk mewakili bilangan yang belum diketahui atau dapat berubah.</p>
+<div class="formula">Contoh: 3x + 5</div>
+<p>Huruf <b>x</b> disebut variabel. Nilai x dapat berbeda-beda. Jika x = 2, maka 3x + 5 = 3(2) + 5 = 11.</p>
+<h3>Perbedaan aritmetika dan aljabar</h3>
+<table><tr><th>Aritmetika</th><th>Aljabar</th></tr><tr><td>4 + 3 = 7</td><td>x + 3</td></tr><tr><td>8 × 2 = 16</td><td>8x</td></tr><tr><td>Bilangan diketahui</td><td>Dapat memuat nilai yang belum diketahui</td></tr></table>
+<h3>Istilah penting</h3>
+<table><tr><th>Istilah</th><th>Arti</th><th>Contoh pada 5x + 7</th></tr>
+<tr><td>Variabel</td><td>Simbol/huruf yang mewakili bilangan</td><td>x</td></tr><tr><td>Koefisien</td><td>Bilangan pengali variabel</td><td>5</td></tr><tr><td>Konstanta</td><td>Bilangan tanpa variabel</td><td>7</td></tr><tr><td>Suku</td><td>Bagian bentuk aljabar yang dipisahkan oleh + atau −</td><td>5x dan 7</td></tr></table>
+<div class="note">Ingat: 1x biasanya ditulis x, sedangkan −1x ditulis −x.</div></section>
+
+<section class="card" id="suku"><h2>2. Suku sejenis dan tidak sejenis</h2>
+<p><b>Suku sejenis</b> memiliki variabel dan pangkat variabel yang sama. Koefisiennya boleh berbeda.</p>
+<div class="grid2"><div class="formula">3x dan 8x<br><span class="small">Sejenis</span></div><div class="formula">4a² dan −2a²<br><span class="small">Sejenis</span></div><div class="formula">5x dan 5y<br><span class="small">Tidak sejenis</span></div><div class="formula">2x dan 2x²<br><span class="small">Tidak sejenis</span></div></div>
+<p>Hanya suku sejenis yang dapat langsung dijumlahkan atau dikurangkan.</p>
+<div class="example"><b>Contoh:</b> 4x + 3x − 2x<br><div class="steps">= (4 + 3 − 2)x<br>= 5x</div></div>
+<div class="example"><b>Bukan:</b> 3x + 2y tidak dapat disederhanakan menjadi 5xy atau 5x. Bentuk tersebut sudah paling sederhana.</div></section>
+
+<section class="card" id="operasi"><h2>3. Operasi bentuk aljabar</h2>
+<h3>A. Penjumlahan</h3><p>Kelompokkan suku-suku sejenis, lalu jumlahkan koefisiennya.</p><div class="formula">2x + 5x = 7x</div>
+<h3>B. Pengurangan</h3><p>Perhatikan tanda negatif. Kurangkan koefisien suku sejenis.</p><div class="formula">9a − 4a = 5a</div>
+<h3>C. Perkalian</h3><p>Kalikan koefisien. Jika variabel sama, pangkatnya dijumlahkan.</p><div class="formula">3x × 2x = 6x²</div><div class="formula">2a × 4b = 8ab</div>
+<h3>D. Pembagian sederhana</h3><p>Bagi koefisien. Jika basis variabel sama, pangkatnya dikurangkan.</p><div class="formula">12x² ÷ 3x = 4x</div>
+<div class="callout"><b>Catatan pangkat:</b> x × x = x²; x² × x³ = x⁵; x⁵ ÷ x² = x³ (dengan x ≠ 0).</div></section>
+
+<section class="card" id="substitusi"><h2>4. Substitusi nilai variabel</h2>
+<p>Substitusi berarti mengganti variabel dengan nilai yang diketahui. Setelah mengganti, hitung mengikuti urutan operasi.</p>
+<div class="example"><b>Contoh:</b> Hitung 2x + 3y jika x = 4 dan y = 2.<div class="steps">= 2(4) + 3(2)<br>= 8 + 6<br>= <b>14</b></div></div>
+<div class="note">Gunakan tanda kurung saat mengganti variabel, terutama jika nilainya negatif. Contoh: jika x = −3, maka 2x = 2(−3) = −6.</div></section>
+
+<section class="card" id="distributif"><h2>5. Sifat distributif</h2>
+<p>Perkalian di luar kurung dikalikan ke setiap suku di dalam kurung.</p>
+<div class="formula">a(b + c) = ab + ac</div>
+<div class="example"><b>Contoh 1:</b> 3(x + 4)<div class="steps">= 3 × x + 3 × 4<br>= 3x + 12</div></div>
+<div class="example"><b>Contoh 2:</b> 2(3x − 5) + 4x<div class="steps">= 6x − 10 + 4x<br>= <b>10x − 10</b></div></div>
+<div class="callout">Hati-hati dengan tanda: −2(x − 3) = −2x + 6, bukan −2x − 6.</div></section>
+
+<section class="card" id="persamaan"><h2>6. Persamaan linear satu variabel (PLSV)</h2>
+<p>Persamaan adalah kalimat matematika yang memiliki tanda sama dengan (=). PLSV memuat satu variabel dengan pangkat tertinggi satu.</p>
+<div class="formula">3x + 5 = 20</div>
+<p>Tujuannya adalah menemukan nilai x yang membuat ruas kiri dan kanan sama. Lakukan operasi yang sama pada kedua ruas.</p>
+<div class="example"><b>Contoh:</b> 3x + 5 = 20<div class="steps">3x + 5 − 5 = 20 − 5<br>3x = 15<br>3x ÷ 3 = 15 ÷ 3<br><b>x = 5</b></div><p class="small">Pemeriksaan: 3(5) + 5 = 20, benar.</p></div>
+<h3>Persamaan dengan variabel di kedua ruas</h3>
+<div class="example">5x − 4 = 2x + 8<div class="steps">5x − 2x = 8 + 4<br>3x = 12<br><b>x = 4</b></div></div></section>
+
+<section class="card" id="soal"><h2>7. Contoh soal berdasarkan tingkat kesulitan</h2>
+<h3><span class="tag easy">MUDAH</span> Mengenali dan menyederhanakan</h3>
+<div class="example"><b>Soal 1.</b> Sederhanakan 4x + 7x − 3x.<details><summary>Lihat pembahasan</summary>Gabungkan koefisien: (4 + 7 − 3)x = 8x. <b>Jawaban: 8x.</b></details></div>
+<div class="example"><b>Soal 2.</b> Tentukan koefisien dan konstanta dari 9a − 6.<details><summary>Lihat pembahasan</summary>Koefisien a adalah 9, sedangkan konstantanya −6.</details></div>
+<div class="example"><b>Soal 3.</b> Jika p = 3, hitung 5p + 2.<details><summary>Lihat pembahasan</summary>5(3) + 2 = 15 + 2 = <b>17</b>.</details></div>
+
+<h3><span class="tag medium">SEDANG</span> Operasi campuran dan distributif</h3>
+<div class="example"><b>Soal 4.</b> Sederhanakan 3(2x − 4) + 5x + 7.<details><summary>Lihat pembahasan</summary>3(2x − 4) = 6x − 12. Maka 6x − 12 + 5x + 7 = 11x − 5. <b>Jawaban: 11x − 5.</b></details></div>
+<div class="example"><b>Soal 5.</b> Hitung 2a × 3a² − 4a³ jika a = 2.<details><summary>Lihat pembahasan</summary>2a × 3a² = 6a³. Jadi 6a³ − 4a³ = 2a³. Substitusi a = 2: 2(2³) = 2(8) = <b>16</b>.</details></div>
+<div class="example"><b>Soal 6.</b> Tentukan x dari 4(x − 2) = 2x + 10.<details><summary>Lihat pembahasan</summary>4x − 8 = 2x + 10; 4x − 2x = 10 + 8; 2x = 18; <b>x = 9</b>.</details></div>
+
+<h3><span class="tag hard">SULIT</span> Penalaran dan soal cerita</h3>
+<div class="example"><b>Soal 7.</b> Keliling persegi panjang adalah 54 cm. Panjangnya 3 cm lebih besar daripada dua kali lebarnya. Tentukan panjang dan lebarnya.<details><summary>Lihat pembahasan</summary>Misalkan lebar = x, panjang = 2x + 3. Keliling 2(p + l) = 54, sehingga p + l = 27. Maka (2x + 3) + x = 27; 3x + 3 = 27; 3x = 24; x = 8. Lebar = <b>8 cm</b>, panjang = 2(8) + 3 = <b>19 cm</b>. Cek: 2(19 + 8) = 54 cm.</details></div>
+<div class="example"><b>Soal 8.</b> Tiga bilangan bulat berurutan memiliki jumlah 72. Tentukan ketiga bilangan tersebut.<details><summary>Lihat pembahasan</summary>Misalkan bilangan pertama x. Dua berikutnya x + 1 dan x + 2. Persamaan: x + (x + 1) + (x + 2) = 72; 3x + 3 = 72; 3x = 69; x = 23. Bilangannya adalah <b>23, 24, dan 25</b>.</details></div>
+<div class="example"><b>Soal 9.</b> Setelah sebuah bilangan dikalikan 4, hasilnya dikurangi 7 dan sama dengan tiga kali bilangan tersebut ditambah 9. Tentukan bilangannya.<details><summary>Lihat pembahasan</summary>Misalkan bilangan = x. Bentuk persamaan: 4x − 7 = 3x + 9. Kurangi 3x dari kedua ruas: x − 7 = 9. Tambah 7: <b>x = 16</b>. Cek: 4(16) − 7 = 57 dan 3(16) + 9 = 57.</details></div>
+</section>
+
+<section class="card" id="latihan"><h2>8. Latihan mandiri</h2><p>Pilih satu jawaban untuk setiap soal, lalu tekan <b>Periksa jawaban</b>. Cobalah mengerjakan tanpa membuka contoh sebelumnya.</p>
+<form id="quiz">
+<div class="quiz-q"><b>1. Bentuk sederhana dari 6x + 2x − 5x adalah ...</b><label><input type="radio" name="q1" value="a"> 3x</label><label><input type="radio" name="q1" value="b"> 13x</label><label><input type="radio" name="q1" value="c"> 8x</label></div>
+<div class="quiz-q"><b>2. Koefisien y pada 7 − 4y adalah ...</b><label><input type="radio" name="q2" value="a"> 7</label><label><input type="radio" name="q2" value="b"> −4</label><label><input type="radio" name="q2" value="c"> 4</label></div>
+<div class="quiz-q"><b>3. Jika a = 5, nilai 3a − 8 adalah ...</b><label><input type="radio" name="q3" value="a"> 7</label><label><input type="radio" name="q3" value="b"> 15</label><label><input type="radio" name="q3" value="c"> 23</label></div>
+<div class="quiz-q"><b>4. Hasil dari 2(3x + 4) adalah ...</b><label><input type="radio" name="q4" value="a"> 6x + 4</label><label><input type="radio" name="q4" value="b"> 5x + 6</label><label><input type="radio" name="q4" value="c"> 6x + 8</label></div>
+<div class="quiz-q"><b>5. Nilai x yang memenuhi 5x + 3 = 28 adalah ...</b><label><input type="radio" name="q5" value="a"> 5</label><label><input type="radio" name="q5" value="b"> 6</label><label><input type="radio" name="q5" value="c"> 7</label></div>
+<div class="quiz-q"><b>6. Hasil dari 3x × 2x² adalah ...</b><label><input type="radio" name="q6" value="a"> 5x³</label><label><input type="radio" name="q6" value="b"> 6x³</label><label><input type="radio" name="q6" value="c"> 6x²</label></div>
+<button type="button" onclick="checkQuiz()">Periksa jawaban</button> <button type="reset" style="background:#64748b">Ulangi</button>
+<div id="result" class="result" aria-live="polite"></div>
+</form>
+<div class="small">Kunci dan pembahasan singkat: 1) 3x, gabungkan koefisien. 2) −4, bilangan pengali y. 3) 7, yaitu 3(5) − 8. 4) 6x + 8, gunakan distributif. 5) 5, karena 5x = 25. 6) 6x³, kalikan koefisien dan jumlahkan pangkat.</div>
+</section>
+
+<section class="card" id="ringkasan"><h2>9. Ringkasan penting</h2>
+<ul><li>Variabel adalah huruf/simbol pengganti bilangan.</li><li>Koefisien adalah bilangan yang mengalikan variabel; konstanta tidak memiliki variabel.</li><li>Gabungkan hanya suku sejenis.</li><li>Pada perkalian variabel dengan basis sama, pangkat dijumlahkan.</li><li>Pada pembagian variabel dengan basis sama, pangkat dikurangkan.</li><li>Sifat distributif: a(b + c) = ab + ac.</li><li>Dalam persamaan, lakukan operasi yang sama pada kedua ruas agar kesetaraan terjaga.</li></ul>
+<div class="note"><b>Target penguasaan:</b> siswa mampu menjelaskan alasan setiap langkah, bukan hanya menghafal hasil akhir.</div>
+</section>
+</main></div>
+<footer>© 2026 <b>Redho Putra</b>. Hak cipta dilindungi.<br>Materi ini disusun untuk tujuan pembelajaran. Dilarang menyalin atau memperbanyak untuk tujuan komersial tanpa izin tertulis dari pemegang hak cipta.</footer>
+<script>
+function checkQuiz(){
+ const key={q1:'a',q2:'b',q3:'a',q4:'c',q5:'a',q6:'b'};
+ let score=0,answered=0;
+ for(const [q,a] of Object.entries(key)){
+  const picked=document.querySelector('input[name="'+q+'"]:checked');
+  if(picked){answered++;if(picked.value===a)score++;}
+ }
+ const el=document.getElementById('result');
+ el.textContent='Hasil: '+score+' dari 6 benar. Terjawab: '+answered+'/6 soal.'+(answered<6?' Masih ada soal yang belum dijawab.':'');
+ el.style.color=score>=5?'#166534':'#1e40af';
+}
+</script>
+</body></html>
